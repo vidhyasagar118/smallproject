@@ -1,5 +1,5 @@
 import React from "react";
-import Card from "./card";
+import Card from "./Card";
 export default function CardPage() {
   return (
     <div style={{ display: "flex", justifyContent: "center", marginTop: "20px" }}>
