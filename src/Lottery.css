@@ -1,0 +1,58 @@
+.LOTcontainer {
+width: 100vw; 
+height: auto; display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background-color: #e6f7ff;
+  border-radius: 10px;
+  padding: 30px;
+  margin-top: 40px;
+}
+
+.LOTcontainer h1 {
+  color: #003366;
+}
+
+.LOTcontainer button {
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #00b894;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.LOTcontainer button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+.LOTcontainer span {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2d3436;
+}
+
+.giftcontainer {
+  margin-top: 30px;
+  padding: 25px;
+  text-align: center;
+  background: linear-gradient(135deg, #ffeaa7, #fab1a0);
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.giftcontainer button {
+  margin-top: 15px;
+  padding: 10px 18px;
+  font-size: 16px;
+  background-color: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

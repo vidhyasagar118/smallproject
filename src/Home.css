@@ -1,0 +1,22 @@
+.homediv {
+    background-color: lightgreen;
+    color: white;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.homebtns {
+    padding: 10px 20px;
+    background-color: rgb(85, 204, 204);
+    color: #000000;
+    border: 10px solid white;
+    box-shadow: 5px 10px 15px rgb(13, 13, 48);
+    cursor: pointer;
+}
+button:hover {
+    background-color: rgb(65, 184, 184);
+    transform: scale(1.05);
+}

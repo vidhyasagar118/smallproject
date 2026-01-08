@@ -1,0 +1,48 @@
+.like-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  margin-top: 40px;
+  background: #ffe6e6;
+  border-radius: 12px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.like-container h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #e74c3c;
+}
+
+.like-container p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.heart-icon {
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.heart-icon:hover {
+  transform: scale(1.2);
+}
+
+/* Responsive for small devices */
+@media (max-width: 480px) {
+  .like-container h1 {
+    font-size: 24px;
+  }
+  .heart-icon {
+    width: 80px;
+    height: 80px;
+  }
+}

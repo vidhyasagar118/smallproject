@@ -21,26 +21,24 @@ export default function Card(props) {
 
   return (
     <div className="mb-3" style={mystyle}>
-      <div className="container">
-        <h5 className="mb-3">{props.h}</h5>
-        <img
-          src={props.src}
-          alt="error img"
-          style={{ width: "250px", height: "300px" }}
-        />
-        <ul>
-          <li>{props.point1}</li>
-          <li>{props.point2}</li>
-        </ul>
-      </div>
+      <h5>{props.h}</h5>
+
+      <img
+        src={props.src}
+        alt="error"
+        style={{ width: "250px", height: "300px" }}
+      />
+
+      <ul>
+        <li>{props.point1}</li>
+        <li>{props.point2}</li>
+      </ul>
 
       <div style={mystyle2}>
-        <p>
-          <b style={{ textDecoration: "line-through" }}>{props.oldprice}</b> {props.newprice}
-        </p>
+        <b style={{ textDecoration: "line-through" }}>{props.oldprice}</b>
+        &nbsp;{props.newprice}
       </div>
 
-      {/* Button to change background color */}
       <button onClick={() => setBackColor("lightgreen")}>
         Change Background
       </button>
