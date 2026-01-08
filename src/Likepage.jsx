@@ -1,15 +1,15 @@
-import React from 'react'
-import Likebtn from './likebtn'
+import React from 'react';
+import Likebtn from "./Likebtn";
+
 const Likepage = () => {
   return (
     <div>
-         <Likebtn 
-      h="React Like Button" 
-      desc="Click the heart to like/unlike" 
-    />
-      
+      <Likebtn 
+        h="React Like Button" 
+        desc="Click the heart to like/unlike" 
+      />
     </div>
   )
 }
 
-export default Likepage
+export default Likepage;
