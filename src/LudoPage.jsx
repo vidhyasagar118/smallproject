@@ -1,9 +1,9 @@
 import React from "react";
 import Ludobtns from "./Ludobtns";
-
+import "./Ludopage.css"
 export default function LudoPage() {
   return (
-    <div style={{ display: "flex", justifyContent: "center" }}>
+    <div className="Ludopage">
       <Ludobtns color="green" name="Green" />
       <Ludobtns color="red" name="Red" />
       <Ludobtns color="yellow" name="Yellow" />

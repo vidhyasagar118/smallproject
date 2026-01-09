@@ -15,8 +15,39 @@
     border: 10px solid white;
     box-shadow: 5px 10px 15px rgb(13, 13, 48);
     cursor: pointer;
+    transition: all 0.3s ease;
 }
+
 button:hover {
     background-color: rgb(65, 184, 184);
     transform: scale(1.05);
+}
+
+/* 📱 Mobile devices (max-width: 600px) */
+@media (max-width: 600px) {
+    .homediv {
+        padding: 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .homebtns {
+        padding: 8px 16px;
+        border: 5px solid white;
+        box-shadow: 3px 6px 10px rgb(13, 13, 48);
+        font-size: 14px;
+    }
+
+    button:hover {
+        transform: none;
+    }
+}
+
+@media (min-width: 1024px) {
+    .homebtns {
+        
+        padding: 14px 28px;
+        font-size: 18px;
+        border: 12px solid white;
+    }
 }

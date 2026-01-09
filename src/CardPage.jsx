@@ -5,7 +5,7 @@ export default function CardPage() {
     <div style={{ display: "flex", justifyContent: "center", marginTop: "20px" }}>
       <Card
         h="Smart Phone"
-        src="https://via.placeholder.com/250x300"
+        src="https://ss7.vzw.com/is/image/VerizonWireless/samsung-eureka-e3-titaniumgray?wid=400&hei=400&fmt=webp-alpha"
         point1="6GB RAM"
         point2="128GB Storage"
         oldprice="₹20000"
